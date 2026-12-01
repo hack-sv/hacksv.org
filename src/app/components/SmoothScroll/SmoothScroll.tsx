@@ -26,7 +26,7 @@ export default function SmoothScroll() {
         // Cleanup function
         return () => {
             lenis.destroy();
-            delete (window as typeof window & { lenis?: Lenis }).lenis;
+            delete (window as unknown as { lenis?: Lenis }).lenis;
         };
     }, []);
 
